@@ -1,0 +1,19 @@
+{
+  "versionCode": 30,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/baoledesign12/k-stu-tv/releases/download/v3.0/K-STU-3.0.apk",
+  "changelog": "• Đổi tên ứng dụng sang K-STU (logo, banner TV & giao diện mới)\n• Thêm kho Phim Tổng Hợp (Phim Bộ, Phim Lẻ, Chiếu Rạp, Song Ngữ, 4K)\n• Cơ chế tự động phát hiện & chuyển nguồn khi web đổi tên miền/server\n• Hỗ trợ cập nhật phiên bản mới trực tiếp qua OTA trên TV\n• Thêm mục Ủng hộ nhà phát triển kèm mã QR VietQR",
+  "hhpanda_domains": [
+    "https://hhpanda.st",
+    "https://hhpanda.tv",
+    "https://hhpanda.org",
+    "https://hhpanda.in",
+    "https://hhpanda.vip",
+    "https://hhpanda.me",
+    "https://hhpanda.net",
+    "https://hhpanda.cc"
+  ],
+  "cobephim_home": "https://cobephim.homes",
+  "cobephim_api": "https://egluy2hhb21vaw5ndw9pbmhl.darkbytes.xyz/api/v1",
+  "cobephim_xor_key": "mySecretKey2024"
+}
