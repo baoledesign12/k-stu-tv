@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/baoledesign12/k-stu-tv/releases/download/v3.0/K-STU-3.0.apk",
-  "changelog": "• Đổi tên ứng dụng sang K-STU (logo, banner TV & giao diện mới)\n• Thêm kho Phim Tổng Hợp (Phim Bộ, Phim Lẻ, Chiếu Rạp, Song Ngữ, 4K)\n• Cơ chế tự động phát hiện & chuyển nguồn khi web đổi tên miền/server\n• Hỗ trợ cập nhật phiên bản mới trực tiếp qua OTA trên TV\n• Thêm mục Ủng hộ nhà phát triển kèm mã QR VietQR",
+  "versionCode": 33,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/baoledesign12/k-stu-tv/releases/download/v3.3/K-STU-3.3.apk",
+  "changelog": "• Sửa lỗi phát video Hoạt Hình 3D TQ (HHPanda Secure Player mới), tốc độ nạp cực nhanh\n• Hỗ trợ đủ cả 4 server 1080P V1/V2 & 4K V1/V2 trực tiếp trên ExoPlayer\n• Thêm mục Anime Nhật Bản & Phim AI hiển thị native\n• Làm gọn menu, cập nhật logo K.Cinema chuẩn trên màn hình TV",
   "hhpanda_domains": [
     "https://hhpanda.st",
     "https://hhpanda.tv",
