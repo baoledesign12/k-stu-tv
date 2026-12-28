@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/baoledesign12/k-stu-tv/releases/download/v3.3/K-STU-3.3.apk",
-  "changelog": "• Sửa lỗi phát video Hoạt Hình 3D TQ (HHPanda Secure Player mới), tốc độ nạp cực nhanh\n• Hỗ trợ đủ cả 4 server 1080P V1/V2 & 4K V1/V2 trực tiếp trên ExoPlayer\n• Thêm mục Anime Nhật Bản & Phim AI hiển thị native\n• Làm gọn menu, cập nhật logo K.Cinema chuẩn trên màn hình TV",
+  "versionCode": 34,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/baoledesign12/k-stu-tv/releases/download/v3.4/K-STU-3.4.apk",
+  "changelog": "• Thiết kế lại toàn bộ giao diện điện ảnh mới: thanh điều hướng phía trên, ảnh nền Hero sắc nét & nút Xem ngay / Chọn tập / Lưu phim\n• Hàng phim ngang 16:9 Nổi bật & Đã hoàn thành cực gọn đẹp\n• Tối ưu tải ảnh poster & ảnh nền Hero nhanh mượt ở tất cả các mục\n• Giữ nguyên bộ phát ExoPlayer & Secure Player HHPanda 1080P/4K",
   "hhpanda_domains": [
     "https://hhpanda.st",
     "https://hhpanda.tv",
